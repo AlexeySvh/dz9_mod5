@@ -1,0 +1,27 @@
+
+:root {
+    --primary-button-width: 200px;
+}
+
+.btn-primary {
+    --bs-btn-bg: var(--bs-indigo);
+    --bs-btn-border-color: var(--bs-indigo);
+    --bs-btn-hover-bg: #570ece;
+    --bs-btn-hover-border-color: #520dc2;
+    --bs-btn-active-bg: #520dc2;
+    --bs-btn-active-border-color: #4d0cb6;
+    --bs-btn-disabled-bg: var(--bs-indigo);
+    --bs-btn-disabled-border-color: var(--bs-indigo);
+    --bs-btn-focus-shadow-rgb: 102, 16, 242;
+    width: var(--primary-button-width);
+    max-width: 100%;
+}
+
+#teaAccordion {
+    --bs-accordion-btn-bg: #14448a;
+    --bs-accordion-btn-color: var(--bs-white);
+    --bs-accordion-active-bg: #14448a;
+    --bs-accordion-active-color: var(--bs-white);
+    --bs-accordion-btn-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3E%3C/svg%3E");
+    --bs-accordion-btn-active-icon: var(--bs-accordion-btn-icon);
+}
